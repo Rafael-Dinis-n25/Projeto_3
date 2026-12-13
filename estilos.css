@@ -1,0 +1,22 @@
+body{
+	background-color:#d9edf1;
+	font-size:13 px;
+	font-family:Arial, serif;
+	color:Black;
+}
+
+h1{
+	font-size:30 px;
+	color:Black;
+	font-family:Georgia, serif;
+}
+button{
+	color:red;
+	margin:1em;
+	overflow: auto;
+}
+h2{
+	font-size:23 px;
+	color:black;
+	font-family:Georgia, serif;
+}
